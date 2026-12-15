@@ -1,0 +1,100 @@
+{
+ "id": "tt-protective-earth-resistance",
+ "title": "Largest resistance of the protective earth of the exposed parts in a TT system, by rated residual current (Table 771.3.I)",
+ "source": {
+  "file": "library/standards/AEA_90364-7-771.pdf",
+  "pages": [
+   20
+  ],
+  "clause": "771.3.3.1, Table 771.3.I"
+ },
+ "read_from": "text layer of the standard, PDF page 20 (printed page 9)",
+ "status": "pending review",
+ "keywords": [
+  "tt",
+  "earthing",
+  "protective earth",
+  "resistance",
+  "residual current",
+  "rcd",
+  "touch voltage",
+  "aea 90364-7-771"
+ ],
+ "rules": {
+  "touch_voltage_limit_v": 24,
+  "touch_voltage_basis": "Law 19587 with decrees 351/79 and 911/96 set UL = 24 V; the regulation adopts it (column 2); column 1 (50 V, IEC 60364 for dry and damp locations) is informative",
+  "adopted_column": 3,
+  "adoption_factor": 0.5,
+  "adoption_basis": "column 3 is half of column 2 in every row, to allow for occasional variations",
+  "largest_permanent_ohm": 40,
+  "largest_basis": "the largest permanent resistance of the protective earth is 40 ohm (raised from 10 ohm of the 2002 edition)"
+ },
+ "grids": [
+  {
+   "name": "Table 771.3.I",
+   "columns": [
+    "rated residual current A",
+    "Ra for UL 50 V ohm",
+    "Ra for UL 24 V ohm",
+    "Ra allowed ohm"
+   ],
+   "rows": [
+    [
+     20,
+     2.5,
+     1.2,
+     0.6
+    ],
+    [
+     10,
+     5,
+     2.4,
+     1.2
+    ],
+    [
+     5,
+     10,
+     4.8,
+     2.4
+    ],
+    [
+     3,
+     17,
+     8,
+     4
+    ],
+    [
+     1,
+     50,
+     24,
+     12
+    ],
+    [
+     0.5,
+     100,
+     48,
+     24
+    ],
+    [
+     0.3,
+     167,
+     80,
+     40
+    ],
+    [
+     0.1,
+     500,
+     240,
+     40
+    ],
+    [
+     0.03,
+     1666,
+     800,
+     40
+    ]
+   ],
+   "note": "the last row reads 'up to 30 mA inclusive'"
+  }
+ ]
+}

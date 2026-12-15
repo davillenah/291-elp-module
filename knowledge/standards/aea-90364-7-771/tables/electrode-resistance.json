@@ -1,0 +1,75 @@
+{
+ "id": "electrode-resistance",
+ "title": "Approximate resistance to earth of rods, buried horizontal conductors and circular plates (Annex 771-C.10)",
+ "source": {
+  "file": "library/standards/AEA_90364-7-771.pdf",
+  "pages": [
+   209,
+   210
+  ],
+  "clause": "771-C.10.1 to 771-C.10.3"
+ },
+ "read_from": "text layer of the standard, PDF pages 209 and 210 (printed pages 198 and 199); the equations are garbled in the text layer and were read with the variables listed under them",
+ "status": "pending review",
+ "keywords": [
+  "electrode",
+  "rod",
+  "horizontal conductor",
+  "plate",
+  "resistance to earth",
+  "resistivity",
+  "aea 90364-7-771"
+ ],
+ "formulas": [
+  {
+   "electrode": "vertical rod",
+   "expression": "R = rho / (2 pi L) (ln(8 L / d) - 1)",
+   "variables": {
+    "L": "buried length, m",
+    "d": "diameter, m",
+    "rho": "soil resistivity, ohm m"
+   },
+   "simplified": [
+    {
+     "range": "25 <= L/d <= 100",
+     "expression": "R = 0.75 rho / L",
+     "example": "16 or 19 mm x 1500 mm"
+    },
+    {
+     "range": "100 < L/d <= 600",
+     "expression": "R = rho / L",
+     "example": "16 or 19 mm x 2000 mm"
+    },
+    {
+     "range": "600 < L/d <= 3000",
+     "expression": "R = 1.2 rho / L"
+    }
+   ]
+  },
+  {
+   "electrode": "buried horizontal bare conductor",
+   "expression": "R = rho / (2 pi L) (ln(4 L / d) + ln(L / h) - 2 + 2 h / L - (h / L)^2 + h^4 / (2 L^4) - ...)",
+   "variables": {
+    "L": "length, m",
+    "h": "burial depth, m",
+    "d": "diameter, m",
+    "rho": "soil resistivity, ohm m"
+   },
+   "simplified": [
+    {
+     "range": "L about 45 m with 35 mm2, 50 m with 50 mm2 or 70 m with 70 mm2",
+     "expression": "R = 2 rho / L"
+    }
+   ]
+  },
+  {
+   "electrode": "thin circular plate buried vertically",
+   "expression": "R = rho / (2 D) (1/2 + D / (4 pi h) + 7 D^3 / (384 h^3) + 99 D^5 / (81920 h^5) + ...)",
+   "variables": {
+    "D": "plate diameter, m",
+    "h": "depth of the centre of the plate, m",
+    "rho": "soil resistivity, ohm m"
+   }
+  }
+ ]
+}
