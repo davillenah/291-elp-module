@@ -26,12 +26,39 @@
   },
   "seasonal_factor": {
    "type": "number"
+  },
+  "two_layer": {
+   "type": "object",
+   "properties": {
+    "depth_m": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     }
+    },
+    "reflection_factor": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     }
+    },
+    "series_terms": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "depth_m",
+    "reflection_factor",
+    "series_terms"
+   ],
+   "additionalProperties": false
   }
  },
  "required": [
   "adoption",
   "readings",
-  "seasonal_factor"
+  "seasonal_factor",
+  "two_layer"
  ],
  "additionalProperties": false
 }

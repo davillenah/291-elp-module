@@ -7,5 +7,7 @@
   "max": "el mayor valor"
  },
  "layered": "Las resistividades aparentes varían {ratio} veces con la separación: el suelo no es homogéneo y conviene un modelo de dos capas.",
+ "uniform_only": "El suelo se toma como uniforme: el proyecto no pide el modelo de dos capas.",
+ "two_layer": "Ajustadas las lecturas a un suelo de dos capas, la capa superior tiene {rho1} Ω·m y {depth} m de espesor y la inferior {rho2} Ω·m, con un error cuadrático medio de {error} % respecto de las resistividades aparentes medidas ({terms} términos de la serie de imágenes). El modelo de dos capas es informativo: la resistividad de diseño sigue siendo la adoptada arriba.",
  "no_matters": "Sin asuntos abiertos."
 }

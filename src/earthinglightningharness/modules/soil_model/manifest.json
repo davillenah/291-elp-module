@@ -10,5 +10,5 @@
     "en": ["01_Earthing", "ELP-MC-01_Soil_Resistivity"]
   },
   "requires": [],
-  "publishes": ["soil.resistivity", "soil.measurements"]
+  "publishes": ["soil.resistivity", "soil.measurements", "soil.two_layer"]
 }

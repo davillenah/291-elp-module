@@ -7,5 +7,7 @@
   "max": "The largest value"
  },
  "layered": "The apparent resistivities vary {ratio} times with the spacing: the soil is not uniform and a two-layer model is advisable.",
+ "uniform_only": "The soil is taken as uniform: the project does not ask for the two-layer model.",
+ "two_layer": "Fitting the readings to a two-layer earth, the upper layer has {rho1} Ω·m and is {depth} m thick and the lower one has {rho2} Ω·m, with a root mean square error of {error} % against the measured apparent resistivities ({terms} terms of the image series). The two-layer model is for information: the design resistivity is still the one adopted above.",
  "no_matters": "No open matters."
 }
