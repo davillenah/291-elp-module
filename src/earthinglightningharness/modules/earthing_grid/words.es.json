@@ -15,5 +15,9 @@
  "over": "La resistencia de puesta a tierra, {total} Ω, supera la máxima admitida, {limit} Ω.",
  "more_rods": " Con jabalinas solas harían falta {count}.",
  "apart": "La resistencia total supone que los electrodos están suficientemente separados entre sí: si no lo están, la resistencia real es mayor.",
- "no_matters": "Sin asuntos abiertos."
+ "no_matters": "Sin asuntos abiertos.",
+ "declared": "declarados por el proyecto",
+ "from_standard": {
+  "aea-90364-7-771": "de la Tabla 771.3.I de la AEA 90364-7-771"
+ }
 }

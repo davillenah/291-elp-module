@@ -4,7 +4,7 @@ Este documento calcula la resistencia de puesta a tierra de los electrodos proye
 
 # Datos de diseño
 
-Resistividad del suelo: @@RHO@@ Ω·m, de la memoria de resistividad. Protección diferencial de @@RCD_MA@@ mA, tensión límite convencional @@UL@@ V, factor de adopción @@FACTOR@@ y resistencia máxima permanente @@LARGEST@@ Ω, declarados por el proyecto.
+Resistividad del suelo: @@RHO@@ Ω·m, de la memoria de resistividad. Protección diferencial de @@RCD_MA@@ mA, tensión límite convencional @@UL@@ V, factor de adopción @@FACTOR@@ y resistencia máxima permanente @@LARGEST@@ Ω, @@LIMIT_ORIGIN@@.
 
 # Metodología general de cálculo
 

@@ -4,7 +4,7 @@ This document calculates the resistance to earth of the designed electrodes and 
 
 # Design data
 
-Soil resistivity: @@RHO@@ Ω·m, from the resistivity report. Residual current protection of @@RCD_MA@@ mA, conventional touch voltage limit @@UL@@ V, adoption factor @@FACTOR@@ and permanent largest resistance @@LARGEST@@ Ω, declared by the project.
+Soil resistivity: @@RHO@@ Ω·m, from the resistivity report. Residual current protection of @@RCD_MA@@ mA, conventional touch voltage limit @@UL@@ V, adoption factor @@FACTOR@@ and permanent largest resistance @@LARGEST@@ Ω, @@LIMIT_ORIGIN@@.
 
 # General calculation methodology
 

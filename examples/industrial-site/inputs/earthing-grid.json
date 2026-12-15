@@ -11,9 +11,7 @@
   "depth_m": 0.6
  },
  "limit": {
-  "rcd_a": 0.3,
-  "touch_v": 24,
-  "adoption_factor": 0.5,
-  "largest_ohm": 40
+  "standard": "aea-90364-7-771",
+  "rcd_a": 0.3
  }
 }

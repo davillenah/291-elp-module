@@ -8,6 +8,7 @@ from earthinglightningharness.core.errors import ParameterError
 from earthinglightningharness.core.formatting import compact
 from earthinglightningharness.core.module import Module
 from earthinglightningharness.core.storage import read_json
+from earthinglightningharness.knowledge.standards import Standards
 from earthinglightningharness.modules.earthing_grid import domain, parameters
 
 HERE = Path(__file__).parent
@@ -32,7 +33,7 @@ def _round(value):
 
 class EarthingGridModule(Module):
     def parse(self, raw):
-        p = parameters.parse(raw)
+        p = parameters.parse(raw, Standards())
         if not (p.rods or p.conductor or p.grid):
             raise ParameterError("earthing-grid: design at least one electrode (rods, conductor or grid)")
         return p
@@ -57,7 +58,8 @@ class EarthingGridModule(Module):
         complies = r.total <= r.limit
         return {"RHO": compact(round(r.rho, 1)), "TABLE_PARTS": "\n".join(rows), "TOTAL": _round(r.total), "LIMIT": _round(r.limit),
                 "RCD_MA": compact(round(p.limit.rcd_a * 1000)), "UL": compact(p.limit.touch_v), "FACTOR": compact(p.limit.adoption_factor),
-                "LARGEST": compact(p.limit.largest_ohm), "VERDICT": w["complies"] if complies else w["fails"],
+                "LARGEST": compact(p.limit.largest_ohm),
+                "LIMIT_ORIGIN": w["from_standard"][p.limit.standard] if p.limit.standard else w["declared"], "VERDICT": w["complies"] if complies else w["fails"],
                 "OPEN_MATTERS": "\n".join(f"- {m}" for m in self._matters(p, r, w)) or w["no_matters"]}
 
     @staticmethod

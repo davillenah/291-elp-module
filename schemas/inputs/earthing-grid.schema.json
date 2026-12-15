@@ -25,24 +25,16 @@
   "limit": {
    "type": "object",
    "properties": {
-    "adoption_factor": {
-     "type": "number"
-    },
-    "largest_ohm": {
-     "type": "number"
-    },
     "rcd_a": {
      "type": "number"
     },
-    "touch_v": {
-     "type": "number"
+    "standard": {
+     "type": "string"
     }
    },
    "required": [
-    "adoption_factor",
-    "largest_ohm",
     "rcd_a",
-    "touch_v"
+    "standard"
    ],
    "additionalProperties": false
   },

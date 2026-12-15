@@ -15,5 +15,9 @@
  "over": "The resistance to earth, {total} Ω, is above the largest allowed, {limit} Ω.",
  "more_rods": " With rods alone {count} would be needed.",
  "apart": "The total resistance assumes the electrodes are far enough apart: if they are not, the real resistance is higher.",
- "no_matters": "No open matters."
+ "no_matters": "No open matters.",
+ "declared": "declared by the project",
+ "from_standard": {
+  "aea-90364-7-771": "from Table 771.3.I of AEA 90364-7-771"
+ }
 }
