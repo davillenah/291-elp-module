@@ -1,0 +1,201 @@
+{
+ "id": "protective-conductor-section",
+ "title": "Least section of the protective (PE) and earthing conductors: by the line section (Tables 771.18.III and 771-C.II) or by the adiabatic check (771-C.3.1.1), with the k values of Tables 771-C.III and 771-C.V",
+ "source": {
+  "file": "library/standards/AEA_90364-7-771.pdf",
+  "pages": [
+   138,
+   202,
+   203
+  ],
+  "clause": "771.18.5.5, Table 771.18.III; 771-C.3.1, Table 771-C.II; 771-C.3.1.1; Tables 771-C.III and 771-C.V"
+ },
+ "read_from": "text layer of the standard, PDF pages 138, 202 and 203 (printed pages 127, 191 and 192)",
+ "status": "pending review",
+ "keywords": [
+  "protective conductor",
+  "pe",
+  "earthing conductor",
+  "section",
+  "adiabatic",
+  "k factor",
+  "aea 90364-7-771"
+ ],
+ "rules": {
+  "by_line_section": [
+   {
+    "line_up_to_mm2": 16,
+    "pe": "S"
+   },
+   {
+    "line_up_to_mm2": 35,
+    "pe": "16"
+   },
+   {
+    "line_up_to_mm2": null,
+    "pe": "S/2"
+   }
+  ],
+  "other_material": "when the protective conductor is not of the line conductor's material, each value of the table is multiplied by k1/k2 (Table 771-C.II): k1 of the line conductor (Table 771.19.II), k2 of the protective conductor (Tables 771-C.III to 771-C.VII)",
+  "adiabatic": "S >= sqrt(I^2 t) / k, with I the prospective fault current in A (r.m.s.), t the operating time of the protective device in s, k by the conductor, its insulation and temperatures",
+  "adiabatic_time_s": [
+   0.1,
+   5
+  ],
+  "next_standard_size": "a section not among the standard sizes is raised to the next standard size",
+  "initial_temperature_note": "Table 771-C.III takes an initial temperature of 40 C; another initial temperature follows Annex A of chapter 54 of Part 5"
+ },
+ "grids": [
+  {
+   "name": "Table 771-C.III, insulated protective conductor not in a cable and not bunched with other cables (initial 40 C)",
+   "columns": [
+    "insulation",
+    "final C",
+    "copper",
+    "aluminium",
+    "steel"
+   ],
+   "rows": [
+    [
+     "pvc-70",
+     160,
+     136,
+     90,
+     50
+    ],
+    [
+     "pvc-90",
+     160,
+     136,
+     90,
+     50
+    ],
+    [
+     "epr-xlpe-90",
+     250,
+     170,
+     113,
+     62
+    ],
+    [
+     "rubber-60",
+     200,
+     153,
+     101,
+     56
+    ],
+    [
+     "rubber-85",
+     220,
+     160,
+     106,
+     58
+    ],
+    [
+     "silicone-rubber",
+     350,
+     196,
+     130,
+     71
+    ]
+   ],
+   "note": "for PVC above 300 mm2 the final temperature is 140 C and k is 126 (copper), 83 (aluminium), 46 (steel)"
+  },
+  {
+   "name": "Table 771-C.V, protective conductor that is a core or the armour of a cable, or bunched with other cables",
+   "columns": [
+    "insulation",
+    "initial C",
+    "final C",
+    "copper",
+    "aluminium",
+    "steel"
+   ],
+   "rows": [
+    [
+     "pvc-70",
+     70,
+     160,
+     115,
+     76,
+     42
+    ],
+    [
+     "pvc-90",
+     90,
+     160,
+     100,
+     66,
+     36
+    ],
+    [
+     "epr-xlpe-90",
+     90,
+     250,
+     143,
+     94,
+     52
+    ],
+    [
+     "rubber-60",
+     60,
+     200,
+     141,
+     93,
+     51
+    ],
+    [
+     "rubber-85",
+     85,
+     220,
+     134,
+     89,
+     48
+    ],
+    [
+     "silicone-rubber",
+     180,
+     350,
+     132,
+     87,
+     47
+    ]
+   ],
+   "note": "for PVC above 300 mm2: 103, 68 and 37 (70 C), 86, 57 and 31 (90 C)"
+  },
+  {
+   "name": "Table 771.19.II, k of the line conductors",
+   "columns": [
+    "insulation",
+    "initial C",
+    "final C",
+    "copper",
+    "aluminium"
+   ],
+   "rows": [
+    [
+     "pvc-70",
+     70,
+     160,
+     115,
+     76
+    ],
+    [
+     "epr-xlpe-90",
+     90,
+     250,
+     143,
+     94
+    ],
+    [
+     "rubber-60",
+     60,
+     200,
+     141,
+     93
+    ]
+   ],
+   "note": "PVC above 300 mm2: 103 (copper), 68 (aluminium); source PDF page 147 (printed page 136)"
+  }
+ ]
+}

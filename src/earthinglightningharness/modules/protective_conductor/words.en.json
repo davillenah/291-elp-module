@@ -1,0 +1,24 @@
+{
+ "circuit": "Circuit",
+ "line": "Line conductor [mm²]",
+ "pe_kind": "Protective conductor",
+ "by_line": "By the line section [mm²]",
+ "fault": "Fault",
+ "adiabatic": "By heating [mm²]",
+ "required": "Least standard section [mm²]",
+ "declared": "Designed [mm²]",
+ "none": "beyond the list",
+ "not_declared": "not designed",
+ "complies": "complies",
+ "fails": "does not comply",
+ "materials": {"copper": "copper", "aluminium": "aluminium", "steel": "steel"},
+ "arrangements": {"separate": "insulated and separate", "in_cable": "in the cable or bunched"},
+ "standards": {"aea-90364-7-771": "AEA 90364-7-771 regulation (2006): Tables 771.18.III and 771-C.II, clause 771-C.3.1.1 and Tables 771-C.III, 771-C.V and 771.19.II"},
+ "matters": {
+  "no_size": "{circuit}: the section needed, {value} mm², is above the largest standard section declared.",
+  "short": "{circuit}: the designed protective conductor, {declared} mm², is smaller than the least of {required} mm².",
+  "time": "{circuit}: the clearing time of {time} s is outside the range where the heating check holds; check it with IEC 60949.",
+  "review": "The values of the standard are pending review by a professional; the sections are signed by a licensed professional."
+ },
+ "no_matters": "No open matters."
+}

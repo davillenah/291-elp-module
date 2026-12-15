@@ -1,0 +1,72 @@
+{
+ "title": "Inputs of protective-conductor",
+ "type": "object",
+ "properties": {
+  "circuits": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "clearing_time_s": {
+      "type": "number"
+     },
+     "fault_current_a": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "line_insulation": {
+      "type": "string"
+     },
+     "line_material": {
+      "type": "string"
+     },
+     "line_mm2": {
+      "type": "number"
+     },
+     "pe_arrangement": {
+      "type": "string"
+     },
+     "pe_insulation": {
+      "type": "string"
+     },
+     "pe_material": {
+      "type": "string"
+     },
+     "pe_mm2": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "clearing_time_s",
+     "fault_current_a",
+     "id",
+     "line_insulation",
+     "line_material",
+     "line_mm2",
+     "pe_arrangement",
+     "pe_insulation",
+     "pe_material",
+     "pe_mm2"
+    ]
+   }
+  },
+  "standard": {
+   "type": "string"
+  },
+  "standard_sizes_mm2": {
+   "type": "array",
+   "items": {
+    "type": "number"
+   }
+  }
+ },
+ "required": [
+  "circuits",
+  "standard",
+  "standard_sizes_mm2"
+ ],
+ "additionalProperties": false
+}

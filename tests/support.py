@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REFERENCE_PROJECT = ROOT / "projects" / "reference-project"
 GOLDEN = ROOT / "tests" / "golden" / "files"
 GOLDEN_EN = ROOT / "tests" / "golden" / "files-en"
-MODULES = ("soil-model", "earthing-grid", "touch-step-voltage", "lightning-risk")  # the modules of the examples, in pipeline order; filled as modules are ported
+MODULES = ("soil-model", "earthing-grid", "touch-step-voltage", "protective-conductor", "lightning-risk")  # the modules of the examples, in pipeline order; filled as modules are ported
 EXAMPLES = ROOT / "examples"
 
 

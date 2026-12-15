@@ -1,0 +1,14 @@
+{
+  "id": "protective-conductor",
+  "version": "1.0.0",
+  "title": "Section of the protective conductors (ELP-MC-05)",
+  "question": "Which least section does the protective conductor of each circuit need, by the section of its line conductors and by the heating of the fault current, and does the declared one reach it?",
+  "entry_point": "earthinglightningharness.modules.protective_conductor.module:ProtectiveConductorModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Puesta_a_Tierra", "ELP-MC-05_Seccion_de_Conductores_de_Proteccion"],
+    "en": ["01_Earthing", "ELP-MC-05_Protective_Conductor_Section"]
+  },
+  "requires": [],
+  "publishes": ["protection.pe_sections"]
+}

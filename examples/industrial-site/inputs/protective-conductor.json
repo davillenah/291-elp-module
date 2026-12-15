@@ -1,0 +1,59 @@
+{
+ "standard": "aea-90364-7-771",
+ "standard_sizes_mm2": [
+  1.5,
+  2.5,
+  4,
+  6,
+  10,
+  16,
+  25,
+  35,
+  50,
+  70,
+  95,
+  120,
+  150,
+  185,
+  240,
+  300
+ ],
+ "circuits": [
+  {
+   "id": "TS1",
+   "line_mm2": 10,
+   "line_material": "copper",
+   "line_insulation": "pvc-70",
+   "pe_material": "copper",
+   "pe_insulation": "pvc-70",
+   "pe_arrangement": "in_cable",
+   "fault_current_a": 3000,
+   "clearing_time_s": 0.4,
+   "pe_mm2": 25
+  },
+  {
+   "id": "TS2",
+   "line_mm2": 95,
+   "line_material": "aluminium",
+   "line_insulation": "epr-xlpe-90",
+   "pe_material": "copper",
+   "pe_insulation": "epr-xlpe-90",
+   "pe_arrangement": "separate",
+   "fault_current_a": 12000,
+   "clearing_time_s": 0.5,
+   "pe_mm2": 50
+  },
+  {
+   "id": "TG-TP",
+   "line_mm2": 240,
+   "line_material": "copper",
+   "line_insulation": "epr-xlpe-90",
+   "pe_material": "copper",
+   "pe_insulation": "epr-xlpe-90",
+   "pe_arrangement": "in_cable",
+   "fault_current_a": 20000,
+   "clearing_time_s": 1.0,
+   "pe_mm2": 150
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "circuit": "Circuito",
+ "line": "Conductor de línea [mm²]",
+ "pe_kind": "Conductor de protección",
+ "by_line": "Por la sección de línea [mm²]",
+ "fault": "Falla",
+ "adiabatic": "Por calentamiento [mm²]",
+ "required": "Sección mínima normalizada [mm²]",
+ "declared": "Proyectada [mm²]",
+ "none": "fuera de la lista",
+ "not_declared": "sin proyectar",
+ "complies": "cumple",
+ "fails": "no cumple",
+ "materials": {"copper": "cobre", "aluminium": "aluminio", "steel": "acero"},
+ "arrangements": {"separate": "aislado e independiente", "in_cable": "en el cable o agrupado"},
+ "standards": {"aea-90364-7-771": "Reglamentación AEA 90364-7-771 (2006): Tablas 771.18.III y 771-C.II, cláusula 771-C.3.1.1 y Tablas 771-C.III, 771-C.V y 771.19.II"},
+ "matters": {
+  "no_size": "{circuit}: la sección necesaria, {value} mm², supera la mayor sección normalizada declarada.",
+  "short": "{circuit}: el conductor de protección proyectado, de {declared} mm², es menor que el mínimo de {required} mm².",
+  "time": "{circuit}: el tiempo de despeje de {time} s está fuera del rango en que vale la verificación por calentamiento; hay que verificar con IEC 60949.",
+  "review": "Los valores de la norma están pendientes de revisión por un profesional; las secciones las firma un profesional matriculado."
+ },
+ "no_matters": "Sin asuntos abiertos."
+}

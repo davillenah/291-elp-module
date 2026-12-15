@@ -6,6 +6,7 @@
   "soil-model",
   "earthing-grid",
   "touch-step-voltage",
+  "protective-conductor",
   "lightning-risk"
  ],
  "publish": {},
