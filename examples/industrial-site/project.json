@@ -1,0 +1,14 @@
+{
+ "id": "example-industrial-site",
+ "discipline": "earthing-lightning",
+ "system_type": "industrial",
+ "modules": [
+  "soil-model",
+  "earthing-grid",
+  "touch-step-voltage",
+  "lightning-risk"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": []
+}

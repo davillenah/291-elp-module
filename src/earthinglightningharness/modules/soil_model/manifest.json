@@ -1,0 +1,14 @@
+{
+  "id": "soil-model",
+  "version": "1.0.0",
+  "title": "Soil resistivity (ELP-MC-01)",
+  "question": "Which resistivity of the soil, measured by the Wenner method, is the earthing designed with?",
+  "entry_point": "earthinglightningharness.modules.soil_model.module:SoilModelModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Puesta_a_Tierra", "ELP-MC-01_Resistividad_del_Suelo"],
+    "en": ["01_Earthing", "ELP-MC-01_Soil_Resistivity"]
+  },
+  "requires": [],
+  "publishes": ["soil.resistivity", "soil.measurements"]
+}

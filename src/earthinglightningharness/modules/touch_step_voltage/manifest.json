@@ -1,0 +1,14 @@
+{
+  "id": "touch-step-voltage",
+  "version": "1.0.0",
+  "title": "Touch and step voltages (ELP-MC-03)",
+  "question": "Which touch and step voltages can a person stand during the worst earth fault, and does the rise of earth potential stay under them?",
+  "entry_point": "earthinglightningharness.modules.touch_step_voltage.module:TouchStepVoltageModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Puesta_a_Tierra", "ELP-MC-03_Tensiones_de_Contacto_y_de_Paso"],
+    "en": ["01_Earthing", "ELP-MC-03_Touch_and_Step_Voltages"]
+  },
+  "requires": ["earthing.resistance"],
+  "publishes": ["safety.touch_step"]
+}

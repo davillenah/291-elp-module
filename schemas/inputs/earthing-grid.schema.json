@@ -1,0 +1,80 @@
+{
+ "title": "Inputs of earthing-grid",
+ "type": "object",
+ "properties": {
+  "conductor": {
+   "type": "object",
+   "properties": {
+    "depth_m": {
+     "type": "number"
+    },
+    "diameter_m": {
+     "type": "number"
+    },
+    "length_m": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "depth_m",
+    "diameter_m",
+    "length_m"
+   ],
+   "additionalProperties": false
+  },
+  "limit": {
+   "type": "object",
+   "properties": {
+    "adoption_factor": {
+     "type": "number"
+    },
+    "largest_ohm": {
+     "type": "number"
+    },
+    "rcd_a": {
+     "type": "number"
+    },
+    "touch_v": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "adoption_factor",
+    "largest_ohm",
+    "rcd_a",
+    "touch_v"
+   ],
+   "additionalProperties": false
+  },
+  "rods": {
+   "type": "object",
+   "properties": {
+    "count": {
+     "type": "number"
+    },
+    "diameter_m": {
+     "type": "number"
+    },
+    "length_m": {
+     "type": "number"
+    },
+    "utilisation": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "count",
+    "diameter_m",
+    "length_m",
+    "utilisation"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "conductor",
+  "limit",
+  "rods"
+ ],
+ "additionalProperties": false
+}

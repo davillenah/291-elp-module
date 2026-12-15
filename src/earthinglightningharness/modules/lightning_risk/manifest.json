@@ -1,0 +1,14 @@
+{
+  "id": "lightning-risk",
+  "version": "1.0.0",
+  "title": "Lightning risk and rolling sphere (ELP-MC-04)",
+  "question": "How often is the structure struck, is its risk above the tolerable one, and what do the air terminals protect at the chosen protection level?",
+  "entry_point": "earthinglightningharness.modules.lightning_risk.module:LightningRiskModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["02_Proteccion_contra_Rayos", "ELP-MC-04_Riesgo_por_Rayos"],
+    "en": ["02_Lightning_Protection", "ELP-MC-04_Lightning_Risk"]
+  },
+  "requires": [],
+  "publishes": ["lightning.risk", "lightning.protection"]
+}

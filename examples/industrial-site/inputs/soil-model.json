@@ -1,0 +1,22 @@
+{
+ "readings": [
+  {
+   "spacing_m": 1,
+   "resistance_ohm": 14.3
+  },
+  {
+   "spacing_m": 2,
+   "resistance_ohm": 7.6
+  },
+  {
+   "spacing_m": 4,
+   "resistance_ohm": 4.1
+  },
+  {
+   "spacing_m": 8,
+   "resistance_ohm": 2.2
+  }
+ ],
+ "adoption": "max",
+ "seasonal_factor": 1.2
+}

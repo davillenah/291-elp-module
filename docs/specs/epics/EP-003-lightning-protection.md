@@ -13,7 +13,7 @@ Decide whether a structure needs protection and design it.
 What belongs to another harness: it is reached only through the communication contract (rule 9).
 
 ## Stories
-- [ ] `lightning-risk` module.
+- [x] `lightning-risk` module.
 - [ ] `lps-design` module.
 
 ## Source in EPC-291

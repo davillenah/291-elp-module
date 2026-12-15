@@ -1,0 +1,127 @@
+{
+ "title": "Inputs of lightning-risk",
+ "type": "object",
+ "properties": {
+  "components": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "loss": {
+      "type": "number"
+     },
+     "name": {
+      "type": "string"
+     },
+     "probability": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "loss",
+     "name",
+     "probability"
+    ]
+   }
+  },
+  "flashes": {
+   "type": "object",
+   "properties": {
+    "coefficient": {
+     "type": "number"
+    },
+    "exponent": {
+     "type": "number"
+    },
+    "thunderstorm_days": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "coefficient",
+    "exponent",
+    "thunderstorm_days"
+   ],
+   "additionalProperties": false
+  },
+  "location_factor": {
+   "type": "number"
+  },
+  "protection": {
+   "type": "object",
+   "properties": {
+    "level": {
+     "type": "string"
+    },
+    "sphere_radius_m": {
+     "type": "number"
+    },
+    "terminals": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "height_m": {
+        "type": "number"
+       },
+       "id": {
+        "type": "string"
+       },
+       "protect_heights_m": {
+        "type": "array",
+        "items": {
+         "type": "number"
+        }
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "height_m",
+       "id",
+       "protect_heights_m"
+      ]
+     }
+    }
+   },
+   "required": [
+    "level",
+    "sphere_radius_m",
+    "terminals"
+   ],
+   "additionalProperties": false
+  },
+  "structure": {
+   "type": "object",
+   "properties": {
+    "height_m": {
+     "type": "number"
+    },
+    "length_m": {
+     "type": "number"
+    },
+    "width_m": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "height_m",
+    "length_m",
+    "width_m"
+   ],
+   "additionalProperties": false
+  },
+  "tolerable_risk": {
+   "type": "number"
+  }
+ },
+ "required": [
+  "components",
+  "flashes",
+  "location_factor",
+  "protection",
+  "structure",
+  "tolerable_risk"
+ ],
+ "additionalProperties": false
+}

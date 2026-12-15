@@ -1,0 +1,11 @@
+{
+ "fault_current_a": 100,
+ "clearing_time_s": 0.5,
+ "surface_resistivity_ohm_m": 3000,
+ "surface_factor": 0.75,
+ "body_coefficient": 0.116,
+ "body_weight_kg": 50,
+ "body_resistance_ohm": 1000,
+ "touch_factor": 1.5,
+ "step_factor": 6
+}

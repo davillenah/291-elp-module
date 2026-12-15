@@ -1,0 +1,19 @@
+{
+ "part": "Electrode",
+ "description": "Description",
+ "resistance": "R [Ω]",
+ "kinds": {
+  "rods": "Rods",
+  "conductor": "Horizontal conductor",
+  "grid": "Grid"
+ },
+ "rods": "{count} rods of {length} m and {diameter} mm, utilisation factor {eta}",
+ "conductor": "{length} m buried at {depth} m",
+ "grid": "{area} m² with {length} m of conductor at {depth} m",
+ "complies": "complies",
+ "fails": "does not comply",
+ "over": "The resistance to earth, {total} Ω, is above the largest allowed, {limit} Ω.",
+ "more_rods": " With rods alone {count} would be needed.",
+ "apart": "The total resistance assumes the electrodes are far enough apart: if they are not, the real resistance is higher.",
+ "no_matters": "No open matters."
+}

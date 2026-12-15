@@ -1,0 +1,11 @@
+{
+ "spacing": "Spacing a [m]",
+ "reading": "Reading R [Ω]",
+ "apparent": "Apparent ρ [Ω·m]",
+ "adoption": {
+  "mean": "The mean",
+  "max": "The largest value"
+ },
+ "layered": "The apparent resistivities vary {ratio} times with the spacing: the soil is not uniform and a two-layer model is advisable.",
+ "no_matters": "No open matters."
+}

@@ -1,0 +1,45 @@
+{
+ "title": "Inputs of touch-step-voltage",
+ "type": "object",
+ "properties": {
+  "body_coefficient": {
+   "type": "number"
+  },
+  "body_resistance_ohm": {
+   "type": "number"
+  },
+  "body_weight_kg": {
+   "type": "number"
+  },
+  "clearing_time_s": {
+   "type": "number"
+  },
+  "fault_current_a": {
+   "type": "number"
+  },
+  "step_factor": {
+   "type": "number"
+  },
+  "surface_factor": {
+   "type": "number"
+  },
+  "surface_resistivity_ohm_m": {
+   "type": "number"
+  },
+  "touch_factor": {
+   "type": "number"
+  }
+ },
+ "required": [
+  "body_coefficient",
+  "body_resistance_ohm",
+  "body_weight_kg",
+  "clearing_time_s",
+  "fault_current_a",
+  "step_factor",
+  "surface_factor",
+  "surface_resistivity_ohm_m",
+  "touch_factor"
+ ],
+ "additionalProperties": false
+}

@@ -1,0 +1,37 @@
+{
+ "title": "Inputs of soil-model",
+ "type": "object",
+ "properties": {
+  "adoption": {
+   "type": "string"
+  },
+  "readings": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "resistance_ohm": {
+      "type": "number"
+     },
+     "spacing_m": {
+      "type": "number"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "resistance_ohm",
+     "spacing_m"
+    ]
+   }
+  },
+  "seasonal_factor": {
+   "type": "number"
+  }
+ },
+ "required": [
+  "adoption",
+  "readings",
+  "seasonal_factor"
+ ],
+ "additionalProperties": false
+}

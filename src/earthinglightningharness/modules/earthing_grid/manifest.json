@@ -1,0 +1,14 @@
+{
+  "id": "earthing-grid",
+  "version": "1.0.0",
+  "title": "Earthing electrodes and grid (ELP-MC-02)",
+  "question": "Which resistance to earth do the designed electrodes give, and is it under the largest the earthing system allows?",
+  "entry_point": "earthinglightningharness.modules.earthing_grid.module:EarthingGridModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Puesta_a_Tierra", "ELP-MC-02_Electrodos_y_Malla"],
+    "en": ["01_Earthing", "ELP-MC-02_Electrodes_and_Grid"]
+  },
+  "requires": ["soil.resistivity"],
+  "publishes": ["earthing.resistance", "earthing.limit", "earthing.electrodes"]
+}

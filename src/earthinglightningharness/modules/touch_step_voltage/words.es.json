@@ -1,0 +1,6 @@
+{
+ "safe": "la elevación de potencial no supera la tensión de contacto tolerable: no hace falta un estudio de tensiones de la disposición real.",
+ "study": "La elevación de potencial supera la tensión de contacto tolerable: hay que calcular las tensiones de contacto y de paso de la disposición real de la malla.",
+ "no_matters": "Sin asuntos abiertos.",
+ "over": "supera la tensión de contacto tolerable: hay que calcular las tensiones de la disposición real."
+}

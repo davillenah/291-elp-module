@@ -1,0 +1,16 @@
+{
+ "component": "Componente",
+ "terminal": "Captor",
+ "terminal_height": "Altura [m]",
+ "point": "Altura a proteger [m]",
+ "radius": "Radio protegido [m]",
+ "taller": "no aplica",
+ "declared": "declarada por el proyecto",
+ "derived": "de {days} días de tormenta por año, $N_g = {c} \\, T_d^{{{e}}}$",
+ "needed": "la estructura necesita protección contra rayos.",
+ "not_needed": "la estructura no necesita protección contra rayos.",
+ "needs_design": "El riesgo supera el tolerable: hay que proyectar el sistema de protección contra rayos y recalcular el riesgo con sus probabilidades.",
+ "taller_matter": "El captor {terminal} es más alto que el radio de la esfera: el método de la esfera rodante no se aplica así.",
+ "unprotected": "El captor {terminal} no protege la altura de {height} m: hace falta un captor más alto o más cercano.",
+ "no_matters": "Sin asuntos abiertos."
+}

@@ -1,0 +1,11 @@
+{
+ "spacing": "Separación a [m]",
+ "reading": "Lectura R [Ω]",
+ "apparent": "ρ aparente [Ω·m]",
+ "adoption": {
+  "mean": "el promedio",
+  "max": "el mayor valor"
+ },
+ "layered": "Las resistividades aparentes varían {ratio} veces con la separación: el suelo no es homogéneo y conviene un modelo de dos capas.",
+ "no_matters": "Sin asuntos abiertos."
+}

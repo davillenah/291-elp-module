@@ -13,9 +13,9 @@ Design an earthing system that is safe under the worst fault.
 What belongs to another harness: it is reached only through the communication contract (rule 9).
 
 ## Stories
-- [ ] `soil-model` module.
-- [ ] `earthing-grid` module.
-- [ ] `touch-step-voltage` module.
+- [x] `soil-model` module.
+- [x] `earthing-grid` module.
+- [x] `touch-step-voltage` module.
 
 ## Source in EPC-291
 calculation/grounding. Ported once, as in `docs/adr/0006-port-from-epc-291.md`.

@@ -1,0 +1,47 @@
+{
+ "structure": {
+  "length_m": 40,
+  "width_m": 20,
+  "height_m": 8
+ },
+ "flashes": {
+  "thunderstorm_days": 40,
+  "coefficient": 0.04,
+  "exponent": 1.25
+ },
+ "location_factor": 1.0,
+ "components": [
+  {
+   "name": "RA",
+   "probability": 1.0,
+   "loss": 0.0001
+  },
+  {
+   "name": "RB",
+   "probability": 1.0,
+   "loss": 0.001
+  }
+ ],
+ "tolerable_risk": 1e-05,
+ "protection": {
+  "level": "III",
+  "sphere_radius_m": 45,
+  "terminals": [
+   {
+    "id": "P1",
+    "height_m": 13,
+    "protect_heights_m": [
+     8,
+     10
+    ]
+   },
+   {
+    "id": "P2",
+    "height_m": 13,
+    "protect_heights_m": [
+     8
+    ]
+   }
+  ]
+ }
+}

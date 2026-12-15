@@ -1,0 +1,19 @@
+{
+ "part": "Electrodo",
+ "description": "Descripción",
+ "resistance": "R [Ω]",
+ "kinds": {
+  "rods": "Jabalinas",
+  "conductor": "Conductor horizontal",
+  "grid": "Malla"
+ },
+ "rods": "{count} jabalinas de {length} m y {diameter} mm, factor de utilización {eta}",
+ "conductor": "{length} m enterrado a {depth} m",
+ "grid": "{area} m² con {length} m de conductor a {depth} m",
+ "complies": "cumple",
+ "fails": "no cumple",
+ "over": "La resistencia de puesta a tierra, {total} Ω, supera la máxima admitida, {limit} Ω.",
+ "more_rods": " Con jabalinas solas harían falta {count}.",
+ "apart": "La resistencia total supone que los electrodos están suficientemente separados entre sí: si no lo están, la resistencia real es mayor.",
+ "no_matters": "Sin asuntos abiertos."
+}

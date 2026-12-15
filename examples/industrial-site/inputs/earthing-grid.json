@@ -1,0 +1,19 @@
+{
+ "rods": {
+  "count": 4,
+  "length_m": 1.5,
+  "diameter_m": 0.0146,
+  "utilisation": 0.8
+ },
+ "conductor": {
+  "length_m": 40,
+  "diameter_m": 0.0089,
+  "depth_m": 0.6
+ },
+ "limit": {
+  "rcd_a": 0.3,
+  "touch_v": 24,
+  "adoption_factor": 0.5,
+  "largest_ohm": 40
+ }
+}

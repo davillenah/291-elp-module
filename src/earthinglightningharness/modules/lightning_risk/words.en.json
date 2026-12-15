@@ -1,0 +1,16 @@
+{
+ "component": "Component",
+ "terminal": "Terminal",
+ "terminal_height": "Height [m]",
+ "point": "Height to protect [m]",
+ "radius": "Protected radius [m]",
+ "taller": "does not apply",
+ "declared": "declared by the project",
+ "derived": "from {days} thunderstorm days per year, $N_g = {c} \\, T_d^{{{e}}}$",
+ "needed": "the structure needs lightning protection.",
+ "not_needed": "the structure does not need lightning protection.",
+ "needs_design": "The risk is above the tolerable one: design the lightning protection system and calculate the risk again with its probabilities.",
+ "taller_matter": "Terminal {terminal} is taller than the sphere radius: the rolling sphere method does not apply that way.",
+ "unprotected": "Terminal {terminal} does not protect the height of {height} m: a taller or closer terminal is needed.",
+ "no_matters": "No open matters."
+}

@@ -10,8 +10,15 @@ Scope: earthing and lightning protection engineering harness. One discipline is 
 | ID | Epic | Goal | PRD | Priority | Status |
 |---|---|---|---|---|---|
 | EP-001 | Foundation | Engine ready and the shared facts of every earthing-lightning study in one design basis, fed by standards data. | `docs/specs/epics/EP-001-foundation.md` | 1 | in progress |
-| EP-002 | Soil and earthing grid | Design an earthing system that is safe under the worst fault. | `docs/specs/epics/EP-002-soil-and-earthing-grid.md` | 1 | open |
-| EP-003 | Lightning protection | Decide whether a structure needs protection and design it. | `docs/specs/epics/EP-003-lightning-protection.md` | 2 | open |
+| EP-002 | Soil and earthing grid | Design an earthing system that is safe under the worst fault. | `docs/specs/epics/EP-002-soil-and-earthing-grid.md` | 1 | done 2026-12-14 |
+| EP-003 | Lightning protection | Decide whether a structure needs protection and design it. | `docs/specs/epics/EP-003-lightning-protection.md` | 2 | in progress |
 | EP-004 | Bonding and surge protection | Equalise potentials and coordinate surge protective devices. | `docs/specs/epics/EP-004-bonding-and-surge-protection.md` | 2 | open |
 | EP-005 | Deliverables | Issue the documents of the discipline in Spanish and English, rebuilt from templates on every run. | `docs/specs/epics/EP-005-deliverables.md` | 3 | open |
 | EP-006 | Contracts and integration | Exchange data with the other harnesses only through the versioned communication contract. | `docs/specs/epics/EP-006-contracts-and-integration.md` | 2 | open |
+
+## Changes
+| ID | Change | Impact | Affected paths | Priority | Status |
+|---|---|---|---|---|---|
+| CHG-001 | First modules, ported from EPC-291: `soil-model` (Wenner), `earthing-grid` (rods, conductor, grid, TT limit), `touch-step-voltage` (IEEE 80 forms, rise of potential) and `lightning-risk` (exposure, risk, rolling sphere), with the invented example `industrial-site` in both languages. Every constant is a project input `pending review` | first deliverables of the discipline | `modules/`, `examples/industrial-site` | 1 | done 2026-12-14 |
+| CHG-002 | The constants of the earthing and lightning methods (IEEE 80 body coefficients, flash density, location factor, tolerable risk, sphere radii, probabilities and losses of IEC 62305-2, utilisation factor of rods) come from the author's memory in EPC-291: read them in the standards of `library/` and record them in `knowledge/standards` | values not verified | `knowledge/standards`, example inputs | 1 | open |
+| CHG-003 | Still to port or build: two-layer soil model, `lps-design` (air terminals, down conductors, earth termination of the protection), the touch and step voltages of the real grid layout, the plate electrode and the PE and bonding sections (EP-004), and the handoff to the drawing harness | discipline partial | new modules | 2 | open |
