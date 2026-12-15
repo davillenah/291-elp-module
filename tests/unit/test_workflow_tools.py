@@ -20,7 +20,8 @@ def load_hook():
 def documents():
     yield ROOT / "CLAUDE.md"
     yield ROOT / "README.md"
-    yield from (ROOT / "docs").rglob("*.md")
+    legacy = ROOT / "docs" / "legacy-reference" / "epc-291"
+    yield from (d for d in (ROOT / "docs").rglob("*.md") if legacy not in d.parents)
     yield from (ROOT / ".claude").rglob("*.md")
 
 

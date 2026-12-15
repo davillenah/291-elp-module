@@ -14,3 +14,7 @@ Soil resistivity, earth electrodes, touch and step voltages and lightning risk, 
 
 ## 2026-12-15
 - Owner decision: IEC 62305 (IRAM 2184) and IEEE 80 are the base standards of CHG-002; waiting for the documents in the library.
+
+## 2026-12-15: legacy reference of EPC-291
+The old grounding and lightning engines are kept in `docs/legacy-reference/`, reference only. The old platform had no
+two-layer soil model, so CHG-003 starts from the standards.
